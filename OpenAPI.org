@@ -1,1 +1,0 @@
-project_wiki_docs/openapi-spec.yaml
