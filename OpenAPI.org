@@ -1,1 +1,1 @@
-[OpenAPI](https://github.com/user-attachments/files/22677597/openapi-spec.yaml)
+project_wiki_docs/openapi-spec.yaml
